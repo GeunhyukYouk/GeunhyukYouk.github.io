@@ -402,6 +402,7 @@ a:hover { text-decoration: underline; }
 .badge-journal { background: rgba(6, 182, 212, 0.12); color: #0891b2; }
 [data-theme="dark"] .badge-journal { color: #22d3ee; }
 .badge-oral { background: var(--oral-soft); color: var(--oral); }
+.badge-preprint { background: var(--bg-soft); color: var(--text-soft); }
 
 .pub-title {
   font-size: 1rem;
