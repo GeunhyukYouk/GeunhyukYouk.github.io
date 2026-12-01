@@ -593,5 +593,5 @@ a:hover { text-decoration: underline; }
   .pub-teaser img { max-height: 150px; }
 
   .news-item { flex-direction: column; gap: 6px; }
-  .news-date { align-self: flex-start; }
+  .news-date { align-self: flex-start; flex: none; }
 }
